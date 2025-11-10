@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SheakMax</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header__head">
+            <div class="header__logo">SneakMax</div>
+            <div class="header__menu">
+                <nav class="header__head__nav-menu">
+                    <a class="header__head__nav-menu__li" href="#catalog-id">Каталог</a>
+                    <a class="header__head__nav-menu__li" href="#about-us-id">О нас</a>
+                    <a class="header__head__nav-menu__li" href="#quiz-id">Подбор товара</a>
+                    <a class="header__head__nav-menu__li" href="#team-id">Наша команда</a>
+                    <a class="header__head__nav-menu__li" href="#">Доставка и оплата</a>
+                    <a class="header__head__nav-menu__li" href="#contacts-id">Контакты</a>
+                </nav>
+                <div class="basket">
+                    <a class="basket__link" href="#basket">Корзина</a>
+                    <svg class="basket__svg" width="20" height="19" viewBox="0 0 20 19" fill="none"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M20 6.57893H16.6038L13.0359 0.319309C12.8589 0.0083658 12.475 -0.093156 12.1784 0.0938088C11.8823 0.280773 11.7865 0.684867 11.9641 0.996475L15.1461 6.57893H4.85388L8.03587 0.996431C8.21348 0.684823 8.11767 0.280729 7.82164 0.0937645C7.52439 -0.0932003 7.14173 0.00832153 6.96411 0.319265L3.39617 6.57888H0V7.89468H1.35651L2.94432 16.8103C3.11033 17.7438 3.88547 18.421 4.78761 18.421H15.2124C16.1145 18.421 16.8896 17.7438 17.055 16.811L18.6434 7.89468H20C20 7.89468 20 6.57893 20 6.57893ZM15.8264 16.5688C15.7715 16.8797 15.5133 17.1053 15.2124 17.1053H4.78761C4.4867 17.1053 4.22854 16.8798 4.173 16.5681L2.62789 7.89468H17.3721L15.8264 16.5688Z"
+                            fill="white" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+        <div class="hero">
+            <h1 class="hero__bg-text">SneakMax</h1>
+            <div class="header__hero__main-text">Кросовки известных брендов с доставкой по России и СНГ</div>
+            <div class="header__hero__info-text">Мы продаем кроссовки брендов Nike, Adidas, Puma, Reebok, Converse и
+                многие другие по низким ценам</div>
+            <button class="header__btn">Перейти к покупкам</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="catalog" id="catalog-id">
+            <div class="catalog__head">Каталог</div>
+            <div class="catalog__main">
+                <div class="filters">
+                    <div class="filters__head">Подбор<br>по параметрам</div>
+                    <div class="filters__price">
+                        <span class="price-span">Цена, руб</span>
+                        <div class="filters__price-input-div">
+                            <input class="min-price" type="text" placeholder="1850">
+                            <input class="max-price" type="text" placeholder="25 768">
+                        </div>
+                        <svg width="240" height="20" viewBox="0 0 240 20" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <rect x="0.5" y="0.5" width="4" height="19" rx="2" fill="#444B58" stroke="#FFF4EE" />
+                            <rect x="239.5" y="8.5" width="3.00001" height="239" transform="rotate(90 239.5 8.5)"
+                                fill="#444B58" stroke="#FFF4EE" />
+                            <rect x="234.5" y="0.5" width="5" height="19" rx="2.5" fill="#444B58" stroke="#FFF4EE" />
+                        </svg>
+                    </div>
+                    <div class="filters__gender">
+                        <span class="genger__text">Пол</span>
+                        <div class="filters__check">
+                            <input class="checkbox-gender" id="check-1" type="checkbox">мужской</input>
+                            <input class="checkbox-gender" id="check-2" type="checkbox">женский</input>
+                        </div>
+                    </div>
+                    <div class="filters__size">
+                        <span class="filters__size__name">Размер</span>
+                        <div class="size-grid">
+                            <div class="size">35</div>
+                            <div class="size">36</div>
+                            <div class="size">37</div>
+                            <div class="size">38</div>
+                            <div class="size">39</div>
+                            <div class="size">40</div>
+                            <div class="size">41</div>
+                            <div class="size">42</div>
+                            <div class="size">43</div>
+                        </div>
+                    </div>
+                    <button class="filters__btn-use">Применить</button>
+                    <button class="filters__btn-unuse">сбросить</button>
+                </div>
+                <div class="product">
+                    <div class="product__example">
+                        <ul class="product__info">
+                            <li class="product__li-picture"><img class="product__img" src="shoez_1.jpg"></li>
+                            <li class="product__name">Кроссовки Nike Air Force 1 07 QS</li>
+                            <li class="product__price">11&nbsp;000 р</li>
+                        </ul>
+                    </div>
+                    <div class="product__example">
+                        <ul class="product__info">
+                            <li class="product__li-picture"><img class="product__img" src="shoez_1.jpg"></li>
+                            <li class="product__name">Кроссовки Nike Air Force 1 07 QS</li>
+                            <li class="product__price">11&nbsp;000 р</li>
+                        </ul>
+                    </div>
+                    <div class="product__example">
+                        <ul class="product__info">
+                            <li class="product__li-picture"><img class="product__img" src="shoez_1.jpg"></li>
+                            <li class="product__name">Кроссовки Nike Air Force 1 07 QS</li>
+                            <li class="product__price">11&nbsp;000 р</li>
+                        </ul>
+                    </div>
+                    <div class="product__example">
+                        <ul class="product__info">
+                            <li class="product__li-picture"><img class="product__img" src="shoez_1.jpg"></li>
+                            <li class="product__name">Кроссовки Nike Air Force 1 07 QS</li>
+                            <li class="product__price">11&nbsp;000 р</li>
+                        </ul>
+                    </div>
+                    <div class="product__example">
+                        <ul class="product__info">
+                            <li class="product__li-picture"><img class="product__img" src="shoez_1.jpg"></li>
+                            <li class="product__name">Кроссовки Nike Air Force 1 07 QS</li>
+                            <li class="product__price">11&nbsp;000 р</li>
+                        </ul>
+                    </div>
+                    <div class="product__example">
+                        <ul class="product__info">
+                            <li class="product__li-picture"><img class="product__img" src="shoez_1.jpg"></li>
+                            <li class="product__name">Кроссовки Nike Air Force 1 07 QS</li>
+                            <li class="product__price">11&nbsp;000 р</li>
+                        </ul>
+                    </div>
+                    <div class="product__example">
+                        <ul class="product__info">
+                            <li class="product__li-picture"><img class="product__img" src="shoez_1.jpg"></li>
+                            <li class="product__name">Кроссовки Nike Air Force 1 07 QS</li>
+                            <li class="product__price">11&nbsp;000 р</li>
+                        </ul>
+                    </div>
+                    <div class="product__example">
+                        <ul class="product__info">
+                            <li class="product__li-picture"><img class="product__img" src="shoez_1.jpg"></li>
+                            <li class="product__name">Кроссовки Nike Air Force 1 07 QS</li>
+                            <li class="product__price">11&nbsp;000 р</li>
+                        </ul>
+                    </div>
+                    <div class="product__example">
+                        <ul class="product__info">
+                            <li class="product__li-picture"><img class="product__img" src="shoez_1.jpg"></li>
+                            <li class="product__name">Кроссовки Nike Air Force 1 07 QS</li>
+                            <li class="product__price">11&nbsp;000 р</li>
+                        </ul>
+                    </div>
+                    <button class="more-btn">Показать ещё</button>
+                </div>
+            </div>
+
+        </div>
+        <div class="about-us" id="about-us-id">
+            <div class="about-us__figure">
+                <svg width="550" height="424" viewBox="0 0 550 424" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <g clip-path="url(#clip0_43_1020)">
+                        <circle cx="-14" cy="102" r="321.5" stroke="white" stroke-opacity="0.5" />
+                        <circle cx="401.5" cy="-33.5" r="148" stroke="white" stroke-opacity="0.5" />
+                        <circle cx="511.5" cy="65.5" r="7.5" fill="#F14F4F" />
+                    </g>
+                    <defs>
+                        <clipPath id="clip0_43_1020">
+                            <rect width="550" height="424" fill="white" />
+                        </clipPath>
+                    </defs>
+                </svg>
+            </div>
+            <div class="about-us__text">
+                <h2 class="about-us__text__head">Пара слов о нас</h2>
+                <span class="about-us_text__about-us">Спорт держит нас в форме. Учит дисциплине. Объединяет нас. Через
+                    спорт мы
+                    можем менять жизни. В том числе с помощью воодушевляющих историй спортсменов. Чтобы помочь тебе
+                    подняться и двигаться вперед. </span>
+                <div class="about-us__text__author">
+                    <svg width="30" height="3" viewBox="0 0 30 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <line x1="1.31134e-07" y1="1.5" x2="30" y2="1.5" stroke="white" stroke-width="3" />
+                    </svg>
+
+                    <span class="about-us__text__author__span">SneakMax</span>
+                </div>
+            </div>
+            <div class="about-us__piture"><img class="about-us__picture__img" src="about.jpg" alt="about-us_img"></div>
+        </div>
+        <div class="quiz" id="quiz-id">
+            <span class="quiz__head-span">Мы подберем идеальную пару для вас</span>
+            <span class="quiz__info-span">Ответьте на три вопроса и мы вышлем каталог с самыми подходящими для вас
+                моделями </span>
+            <div class="quiz__boots">
+                <span class="quiz__boots__question">Какой тип кроссовок рассматриваете?</span>
+                <div class="quiz__boots-grid">
+                    <ul class="quiz__boots__ansver-ul">
+                        <li class="quiz__boots__ansver__picture"><img class="quiz__boots__ansver__img"
+                                src="shoez_2.jpg"></li>
+                        <li class="quiz__li-checbox"><input class="quiz__checbox" type="checkbox">кеды</input></li>
+                    </ul>
+                    <ul class="quiz__boots__ansver-ul">
+                        <li class="quiz__boots__ansver__picture"><img class="quiz__boots__ansver__img"
+                                src="shoez_2.jpg"></li>
+                        <li class="quiz__li-checbox"><input class="quiz__checbox" type="checkbox">кеды</input></li>
+                    </ul>
+                    <ul class="quiz__boots__ansver-ul">
+                        <li class="quiz__boots__ansver__picture"><img class="quiz__boots__ansver__img"
+                                src="shoez_2.jpg"></li>
+                        <li class="quiz__li-checbox"><input class="quiz__checbox" type="checkbox">кеды</input></li>
+                    </ul>
+                    <ul class="quiz__boots__ansver-ul">
+                        <li class="quiz__boots__ansver__picture"><img class="quiz__boots__ansver__img"
+                                src="shoez_2.jpg"></li>
+                        <li class="quiz__li-checbox"><input class="quiz__checbox" type="checkbox">кеды</input></li>
+                    </ul>
+                    <ul class="quiz__boots__ansver-ul">
+                        <li class="quiz__boots__ansver__picture"><img class="quiz__boots__ansver__img"
+                                src="shoez_2.jpg"></li>
+                        <li class="quiz__li-checbox"><input class="quiz__checbox" type="checkbox">кеды</input></li>
+                    </ul>
+                    <ul class="quiz__boots__ansver-ul">
+                        <li class="quiz__boots__ansver__picture"><img class="quiz__boots__ansver__img"
+                                src="shoez_2.jpg"></li>
+                        <li class="quiz__li-checbox"><input class="quiz__checbox" type="checkbox">кеды</input></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="quiz__stage">
+                <span class="quiz__stage__info">1 из 3</span>
+                <button class="quiz__next-btn">Следующий шаг</button>
+            </div>
+        </div>
+        <div class="team" id="team-id">
+            <div class="team__bg-figure-1"><img src="team_img/Group 72.png" alt="read-round"></div>
+            <h2 class="team__header">Наша команда</h2>
+            <div class="team__group">
+                <div class="team__man">
+                    <ul class="team__man_info">
+                        <li class="man-photo"><img class="team__man__photo__img" src="team_img/Mask Group.png"
+                                alt="man"></li>
+                        <li class="man-name">Максим Золотарев</li>
+                        <li class="man-post">Администратор</li>
+                    </ul>
+                </div>
+                <div class="team__man">
+                    <ul class="team__man_info">
+                        <li class="man-photo"><img class="team__man__photo__img" src="team_img/Mask Group (1).png"
+                                alt="man"></li>
+                        <li class="man-name">Максим Золотарев</li>
+                        <li class="man-post">Администратор</li>
+                    </ul>
+                </div>
+                <div class="team__man">
+                    <ul class="team__man_info">
+                        <li class="man-photo"><img class="team__man__photo__img" src="team_img/Mask Group (2).png"
+                                alt="man"></li>
+                        <li class="man-name">Максим Золотарев</li>
+                        <li class="man-post">Администратор</li>
+                    </ul>
+                </div>
+                <div class="team__man">
+                    <ul class="team__man_info">
+                        <li class="man-photo"><img class="team__man__photo__img" src="team_img/Mask Group (3).png"
+                                alt="man"></li>
+                        <li class="man-name">Максим Золотарев</li>
+                        <li class="man-post">Администратор</li>
+                    </ul>
+                </div>
+                <div class="team__man">
+                    <ul class="team__man_info">
+                        <li class="man-photo"><img class="team__man__photo__img" src="team_img/Mask Group (4).png"
+                                alt="man"></li>
+                        <li class="man-name">Максим Золотарев</li>
+                        <li class="man-post">Администратор</li>
+                    </ul>
+                </div>
+                <div class="team__man">
+                    <ul class="team__man_info">
+                        <li class="man-photo"><img class="team__man__photo__img" src="team_img/Mask Group (5).png"
+                                alt="man"></li>
+                        <li class="man-name">Максим Золотарев</li>
+                        <li class="man-post">Администратор</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="faq" id="faq-id">
+            <h2 class="faq_head">Часто задаваемые вопросы</h2>
+            <div class="faq__all-questions">
+                <ul class="faq__list-q-a">
+                    <li class="faq__question">Вопрос 1
+                        <svg width="25" height="25" viewBox="0 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M24.0527 24.8644L0.370738 0.956325L1.31802 0L25 23.9081L24.0527 24.8644Z"
+                                fill="black" />
+                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                d="M24.6293 1.09188L0.947279 25L0 24.0437L23.682 0.135553L24.6293 1.09188Z"
+                                fill="black" />
+                        </svg>
+                    </li>
+                    <li class="faq__ansver">А это ответ 1: в комплексе функционируют 6 детских садов с площадками,
+                        воспитателями и всякими другими людьми</li>
+                    </li>
+                </ul>
+                <ul class="faq__list-q-a">
+                    <li class="faq__question">Вопрос 2
+                        <svg width="25" height="26" viewBox="0 0 25 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M12.9509 12.3623H25V13.6623H12.9509V26H11.5731V13.6623H0V12.3623H11.5731V0H12.9509V12.3623Z"
+                                fill="black" />
+                        </svg>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="contacts" id="contacts-id">
+            <div class="contacts__info">
+                <h2 class="contacts__head">Контакты</h2>
+                <div class="contacts__first-plase">
+                    <span class="contacts__type-plase">ГЛАВНЫЙ ОФИС</span>
+                    <span class="contacts__ref">?</span>
+                </div>
+                <div class="number">
+                    <span class="plus">+</span><span class="contacts__phone">7 800 789 89 89</span>
+                </div>
+                <span class="contacts__address">г. Санкт-Петербург, Комсомольская, 43 к1</span>
+                <span class="contacts__type-plase">ОТДЕЛ ПРОДАЖ</span>
+                <div class="number">
+                    <span class="plus">+</span><span class="contacts__phone">7 800 789 89 89</span>
+                </div>
+                <span class="contacts__address">г. Санкт-Петербург, Комсомольская, 43 к1</span>
+                <div class="contacts__links">
+                    <div class="contacts__vk">
+                        <a class="contacts__vk__link" href="#vk.ru">
+                            <svg width="24" height="14" viewBox="0 0 24 14" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M12.8842 13.0187C12.8842 13.0187 13.3077 12.9728 13.5246 12.7452C13.7232 12.5368 13.7163 12.1434 13.7163 12.1434C13.7163 12.1434 13.6899 10.3064 14.5633 10.0351C15.4242 9.76838 16.5294 11.8116 17.7025 12.5973C18.5885 13.1913 19.2611 13.0613 19.2611 13.0613L22.3956 13.0187C22.3956 13.0187 24.0346 12.9201 23.2576 11.6614C23.1933 11.5583 22.8042 10.73 20.9276 9.02865C18.9615 7.24769 19.2255 7.53574 21.5922 4.45464C23.0338 2.57842 23.6099 1.43295 23.4298 0.94316C23.2587 0.474663 22.1982 0.599073 22.1982 0.599073L18.67 0.620368C18.67 0.620368 18.4083 0.585623 18.2144 0.698824C18.025 0.809784 17.9022 1.06869 17.9022 1.06869C17.9022 1.06869 17.3444 2.52013 16.5995 3.75526C15.0282 6.36001 14.4004 6.49787 14.1433 6.33648C13.5453 5.95876 13.6945 4.82115 13.6945 4.01305C13.6945 1.48787 14.087 0.435435 12.9312 0.163079C12.5479 0.0722942 12.2655 0.0128915 11.2842 0.00280429C10.0251 -0.00952457 8.96 0.0072875 8.35628 0.295335C7.95456 0.486992 7.64467 0.91514 7.83405 0.939798C8.06704 0.970059 8.59501 1.07878 8.87506 1.45088C9.23661 1.93171 9.22398 3.00993 9.22398 3.00993C9.22398 3.00993 9.43173 5.9823 8.73848 6.35105C8.26331 6.60435 7.61138 6.08766 6.20998 3.72388C5.49263 2.51341 4.95089 1.17517 4.95089 1.17517C4.95089 1.17517 4.84644 0.925227 4.65936 0.790731C4.43325 0.628214 4.11762 0.577778 4.11762 0.577778L0.765023 0.599073C0.765023 0.599073 0.261158 0.612522 0.0763698 0.826596C-0.0877593 1.01601 0.0637444 1.40942 0.0637444 1.40942C0.0637444 1.40942 2.68866 7.40685 5.66135 10.4297C8.38727 13.2003 11.4816 13.0187 11.4816 13.0187H12.8842Z"
+                                    fill="white" />
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="contacts__insta">
+                        <a class="contacts__insta__link" href="#insta">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M11.7344 0C8.54782 0 8.14791 0.0138614 6.89634 0.070523C5.64721 0.127428 4.79458 0.324162 4.04853 0.61282C3.27681 0.910962 2.62218 1.30978 1.97 1.95884C1.31732 2.60765 0.916432 3.25889 0.615762 4.02637C0.32487 4.76881 0.126868 5.61728 0.0706452 6.85945C0.0146668 8.10455 0 8.50264 0 11.6728C0 14.8429 0.0141779 15.2395 0.0708896 16.4846C0.128335 17.7273 0.326092 18.5755 0.616006 19.3177C0.915943 20.0854 1.31684 20.7367 1.96927 21.3855C2.62121 22.0348 3.27583 22.4346 4.04706 22.7327C4.79361 23.0214 5.64648 23.2181 6.89536 23.275C8.14693 23.3317 8.5466 23.3455 11.733 23.3455C14.9198 23.3455 15.3185 23.3317 16.5701 23.275C17.8192 23.2181 18.6728 23.0214 19.4194 22.7327C20.1908 22.4346 20.8445 22.0348 21.4964 21.3855C22.1491 20.7367 22.55 20.0854 22.8507 19.3179C23.1391 18.5755 23.3371 17.727 23.3958 16.4849C23.452 15.2398 23.4667 14.8429 23.4667 11.6728C23.4667 8.50264 23.452 8.10479 23.3958 6.85969C23.3371 5.61703 23.1391 4.76881 22.8507 4.02662C22.55 3.25889 22.1491 2.60765 21.4964 1.95884C20.8438 1.30954 20.1911 0.910719 19.4186 0.61282C18.6706 0.324162 17.8175 0.127428 16.5684 0.070523C15.3168 0.0138614 14.9184 0 11.7308 0H11.7344ZM10.682 2.10382C10.9944 2.10333 11.343 2.10382 11.7346 2.10382C14.8674 2.10382 15.2387 2.115 16.4759 2.17094C17.6199 2.22298 18.2408 2.41315 18.6544 2.57292C19.202 2.78449 19.5923 3.0374 20.0028 3.44594C20.4134 3.85449 20.6677 4.24358 20.8808 4.78831C21.0414 5.19929 21.2328 5.81697 21.2849 6.95507C21.3411 8.18557 21.3533 8.55521 21.3533 11.6704C21.3533 14.7855 21.3411 15.1552 21.2849 16.3857C21.2326 17.5238 21.0414 18.1415 20.8808 18.5524C20.6681 19.0972 20.4134 19.4851 20.0028 19.8934C19.5921 20.3019 19.2022 20.5548 18.6544 20.7664C18.2413 20.9269 17.6199 21.1166 16.4759 21.1686C15.239 21.2245 14.8674 21.2367 11.7346 21.2367C8.60151 21.2367 8.2302 21.2245 6.9933 21.1686C5.84928 21.1161 5.22839 20.9259 4.81454 20.7661C4.26698 20.5546 3.87586 20.3017 3.46519 19.8931C3.05452 19.4846 2.8003 19.0964 2.58714 18.5515C2.42654 18.1405 2.23514 17.5228 2.18307 16.3847C2.12685 15.1542 2.1156 14.7846 2.1156 11.6675C2.1156 8.55034 2.12685 8.18265 2.18307 6.95215C2.23538 5.81405 2.42654 5.19637 2.58714 4.78491C2.79981 4.24018 3.05452 3.85108 3.46519 3.44254C3.87586 3.03399 4.26698 2.78108 4.81454 2.56903C5.22814 2.40853 5.84928 2.21884 6.9933 2.16656C8.07571 2.11792 8.49518 2.10333 10.682 2.1009V2.10382ZM17.9977 4.04175C17.2204 4.04175 16.5897 4.66843 16.5897 5.44199C16.5897 6.21531 17.2204 6.84273 17.9977 6.84273C18.7751 6.84273 19.4058 6.21531 19.4058 5.44199C19.4058 4.66867 18.7751 4.04126 17.9977 4.04126V4.04175ZM11.7345 5.67856C8.40682 5.67856 5.70886 8.36257 5.70886 11.673C5.70886 14.9835 8.40682 17.6662 11.7345 17.6662C15.0621 17.6662 17.7591 14.9835 17.7591 11.673C17.7591 8.36257 15.0619 5.67856 11.7342 5.67856H11.7345ZM11.7346 7.78209C13.8946 7.78209 15.6458 9.52401 15.6458 11.673C15.6458 13.8218 13.8946 15.5639 11.7346 15.5639C9.57446 15.5639 7.82349 13.8218 7.82349 11.673C7.82349 9.52401 9.57446 7.78209 11.7346 7.78209Z"
+                                    fill="white" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <img class="contacts__map" src="map.png" alt="map">
+            <img class="contacts__green-point" src="Exclude.png">
+            <img class="contacts__red-point-1" src="Exclude (1).png">
+            <img class="contacts__green-point-2" src="Exclude.png">
+        </div>
+        <div class="insta" id="insta-id">
+            <div class="insta__question">
+                <h2 class="insta__question__span__head">Есть вопросы?</h2>
+                <span class="insta__question__span__main-text">Заполните форму и наш менеджер свяжется с вами</span>
+                <input class="insta__input-name" type="text" placeholder="Ваше имя">
+                <input class="insta__input-phone" type="text" placeholder="Номер телефона">
+                <button class="insta__btn">Отправить</button>
+            </div>
+            <div class="insta__photo">
+                <img class="insta__img-logo" src="insta_img/1024px-Instagram_logo 1.png" alt="logo">
+                <img class="insta__img-side" src="insta_img/Rectangle 37.jpg" alt="side">
+                <img class="insta__img-midle" src="insta_img/Rectangle 38.jpg" alt="dog">
+                <img class="insta__img-side" src="insta_img/Rectangle 39.jpg" alt="side">
+                <img class="insta__img-side" src="insta_img/Rectangle 40.jpg" alt="side">
+                <img class="insta__img-side" src="insta_img/Rectangle 41.jpg" alt="side">
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="header__logo">SneakMax</div>
+        <nav class="header__head__nav-menu">
+            <a class="header__head__nav-menu__li" href="#catalog-id">Каталог</a>
+            <a class="header__head__nav-menu__li" href="#about-us-id">О нас</a>
+            <a class="header__head__nav-menu__li" href="#quiz-id">Подбор товара</a>
+            <a class="header__head__nav-menu__li" href="#team-id">Наша команда</a>
+            <a class="header__head__nav-menu__li" href="#">Доставка и оплата</a>
+            <a class="header__head__nav-menu__li" href="#contacts-id">Контакты</a>
+        </nav>
+    </footer>
+</body>
+
+</html>
